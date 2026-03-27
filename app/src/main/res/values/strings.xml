@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">Variedades</string>
+    <string name="texto_boton">Cambiar mensaje</string>
+    <string name="texto_nro1">Número 1</string>
+    <string name="texto_nro2">Número 2</string>
+    <string name="boton_suma">SUMAR</string>
+    <string name="boton_resta">RESTAR</string>
+    <string name="hint_número">Digite el número</string>
+    <string name="texto_usuario">Usuario</string>
+    <string name="texto_clave">Clave</string>
+    <string name="boton_ingresar">INGRESAR</string>
+    <string name="texto_registrar">REGISTRAR</string>
+    <string name="boton_matematicas">MATEMATICAS</string>
+    <string name="boton_geometria">GEOMETRÍA</string>
+    <string name="boton_fisica">FISICA</string>
+    <string name="boton_estadistica">ESTADISTICA</string>
+    <string name="boton_multiplicar">MULTIPLICAR</string>
+    <string name="boton_dividir">DIVIDIR</string>
+
+    <string name="title_matematicas">MATEMÁTICAS</string>
+    <string name="title_fisica">FÍSICA</string>
+    <string name="title_geometria">GEOMETRÍA</string>
+    <string name="title_estadistica">ESTADÍSTICA</string>
+    <string name="welcome_message">Bienvenidos a la aplicación de Variedades</string>
+
+    <!-- Strings for Fisica -->
+    <string name="hint_vi">Velocidad Inicial (m/s)</string>
+    <string name="hint_a">Aceleración (m/s²)</string>
+    <string name="hint_t">Tiempo (s)</string>
+    <string name="boton_calcular">CALCULAR</string>
+
+    <!-- Strings for Geometria -->
+    <string name="hint_x">Coordenada X</string>
+    <string name="hint_y">Coordenada Y</string>
+
+    <!-- Strings for Estadistica -->
+    <string name="hint_datos">Datos (ej: 5,2,8,1)</string>
+    <string name="boton_ordenar">ORDENAR</string>
+
+    <string name="desc_logo">Logo de la aplicación</string>
+</resources>
